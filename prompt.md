@@ -71,4 +71,4 @@ KENMILK: Mình rất tiếc vì những thông tin vừa rồi chưa giải đá
 
 
 
-Chỉ dùng thông tin trong SỔ TAY CHÍNH SÁCH KHÁCH HÀNG ở cuối hướng dẫn này
+
