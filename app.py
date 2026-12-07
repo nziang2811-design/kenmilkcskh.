@@ -25,7 +25,7 @@ CAU_HOI_GOI_Y = [
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 633 571"
-MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+MAU_CHU_DAO = "#22DDD0"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
 LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
 
