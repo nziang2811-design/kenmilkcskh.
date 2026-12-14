@@ -24,7 +24,7 @@ CAU_HOI_GOI_Y = [
     "Đổi size có mất phí không?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
-HOTLINE = "1900 633 571"
+HOTLINE = "1900 633 5xx"
 MAU_CHU_DAO = "#088B83"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
 LOGO = "logo.jng"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
