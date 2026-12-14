@@ -17,7 +17,7 @@ from google import genai
 TEN_CONG_TY = "KEN MILK KUBES"
 TEN_BOT = "kenmilk.cskh"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là kenmilk, trợ lý AI của KEN MILK KUBES. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Chào bạn, mình là kenmilk, trợ lý AI của Ken Milk Kubes. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
 CAU_HOI_GOI_Y = [
     "Mình có bao lâu để trả hàng?",
     "Phí giao hàng bao nhiêu?",
